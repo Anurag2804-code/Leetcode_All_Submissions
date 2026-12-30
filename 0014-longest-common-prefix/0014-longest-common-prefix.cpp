@@ -37,7 +37,7 @@ public:
             }
 
         }
-        if(h==0){
+        if(h==0 || strs.empty()){
             return "";
         }
         else{
