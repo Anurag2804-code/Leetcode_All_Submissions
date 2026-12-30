@@ -2,6 +2,9 @@ class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
         int n = strs.size();
+        if(n==0){
+            return "";
+        }
         int s=INT_MAX;
         int l=0;
         for(int i=0;i<n;i++){
@@ -37,7 +40,7 @@ public:
             }
 
         }
-        if(h==0 || strs.empty()){
+        if(h==0){
             return "";
         }
         else{
